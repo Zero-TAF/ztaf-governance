@@ -11,3 +11,5 @@ One line per CR. State transitions are recorded here and in the CR file itself.
 | CR-ZTAF-005 | Land Wave 5: conformance and evaluation | Estate | W5 | Implemented (2026-11-24) |
 | CR-ZTAF-006 | Land Wave 6: examples and bindings | Estate | W6 | Implemented (2026-11-29) |
 | CR-ZTAF-007 | Execute the upstream lodging programme | Estate, Governance | — | Implemented (2026-11-29) |
+| CR-ZTAF-008 | Adoption extension: playbook, maturity model, scenarios; maturity placement | Estate | — | Implemented (2026-11-29) |
+| CR-ZTAF-009 | Publish the certification-scheme plan | Governance | — | Implemented (2026-11-29) |
