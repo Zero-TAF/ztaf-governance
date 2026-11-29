@@ -133,7 +133,7 @@ Authority ladder descends (a repo depends on the tier below, never above) — sa
 ## 8. Wave 1 execution checklist (on approval)
 
 1. `zero-taf/.github`: set org name "Zero-Trust Agent Framework", description (§1), profile README (mission, slogan, diagram, estate cross-links), community-health files; push to the existing empty `.github` repo (first branch: `main`).
-2. Create `ztaf-governance`, `ztaf-foundations`, `ztaf-landscape`, **`ztaf-adoption`** (public; **MIT** — matches AOP, the direct sibling programme; ES uses Apache-2.0, WSF none detected).
+2. Create `ztaf-governance`, `ztaf-foundations`, `ztaf-landscape`, **`ztaf-adoption`** (public; **MIT** — the estate's recorded standing choice per ADR-ZTAF-0008; note: the AOP estate later unified on Apache-2.0 under their ADR-0013, a deliberate recorded divergence).
 3. Seed each repo: README with "owns / does not own" sections + authority/tier/wave/status table (AOP convention); move `ADR-ZTAF-000.md` + `research/` + `plan/` into `ztaf-governance` (decisions/ and docs/foundational-research/).
 4. Draft ADR-ZTAF-0001..0007 from §5 (status: Proposed).
 5. Local workspace: `git init`, connect remotes, mirror estate layout under `/Volumes/512GBORICO/Developer/Zero-TAF/`.
@@ -147,7 +147,7 @@ Authority ladder descends (a repo depends on the tier below, never above) — sa
 
 - **Rival convergence velocity:** OVERT, Proof-of-Control, TxT, NIST SP 1800 are all moving in 2026–2027; `ztaf-landscape` needs a refresh cadence (quarterly CR) so claims stay honest.
 - **Narrowed novelty discipline:** the founding ADR must enshrine that Zero-TAF claims the *binding*, not the tenets — overclaiming would be caught immediately by NIST's Oct 2026 text.
-- **Licence compatibility** across the estate (WSF CC BY 4.0 / ATF CC BY 4.0 / AOP practice) — verify AOP's licence at Wave 1 and match.
+- ~~**Licence compatibility** across the estate ... verify AOP's licence at Wave 1 and match.~~ **Resolved (ADR-ZTAF-0008, 2026-11-29):** the estate is MIT by standing decision — the AOP estate's move to Apache-2.0 (their ADR-0013) is a recorded divergence, not a match to chase.
 - **Naming risk:** "Zero-TAF" vs the acronym collision with TAF (Terrestrial Adjacent... / TAID) — low; verified unused in the agentic-security context; slogan "Zero Tough" is distinctive and verified unused.
 - **Governance bandwidth:** 14 repos at maturity is AOP-scale; the wave gates prevent premature estate sprawl (the exact failure ADR-0004 guards against inside AOP).
 - **Owner rulings recorded 2026-11-22 (execution constraints):** (1) **No external collaboration materials or standards are used as sources, and none are referenced in Zero-TAF content** — all CSP-facing agent-trust scenarios are rebuilt from first principles (scoped as a later task). (2) **`ztaf-adoption` launches in Wave 1** as the practice methodology. (3) **Whether `Assessment-Models` carries the ZTAF maturity model is explicitly deferred** and scoped as a later task; until decided, maturity artifacts stay out of Wave 1.
