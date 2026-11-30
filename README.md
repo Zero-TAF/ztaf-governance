@@ -45,6 +45,7 @@ The governance repository for the Zero-Trust Agent Framework programme: architec
 | `ztaf-evaluation` | T5 | W5 | Active |
 | `ztaf-examples` | T6 | W6 | Active |
 | `ztaf-bindings` | T6 | W6 | Active |
+| `Zero-TAF.github.io` | T0 (org surface) | site | Active (CR-ZTAF-011) — rendering surface, invents no normative content |
 
 The authority ladder descends: a repository depends on the tier below it, never on the tier above it.
 
