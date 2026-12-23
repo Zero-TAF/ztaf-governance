@@ -15,4 +15,4 @@ One line per CR. State transitions are recorded here and in the CR file itself.
 | CR-ZTAF-009 | Publish the certification-scheme plan | Governance | — | Implemented (2026-11-29) |
 | CR-ZTAF-010 | Licence unification on MIT, exhaustive | Governance | — | Implemented (2026-11-29) |
 | CR-ZTAF-011 | Land the programme site at the organisation root | Estate | — | Implemented (2026-11-30) |
-| CR-ZTAF-012 | Integrate OWASP AIVSS into Zero-TAF assurance and operational governance | Estate, Model, Governance | — | Proposed (2026-12-23) |
+| CR-ZTAF-012 | Integrate OWASP AIVSS into Zero-TAF assurance and operational governance | Estate, Model, Governance | — | Accepted (2026-12-23) |
