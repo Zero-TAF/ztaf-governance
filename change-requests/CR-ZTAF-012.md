@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Status | Proposed |
+| Status | Accepted |
 | Date | 2026-12-23 |
 | Owner | Emmanuel A. Otchere |
 | Layer | Estate, Model, Governance |
@@ -91,7 +91,7 @@ These are recommendations for discussion, not claims of an OWASP gap or requests
 
 ## 4. Acceptance criteria
 
-- [ ] This CR is accepted by the programme owner and recorded in the CR register.
+- [x] Accepted by the programme owner on 2026-12-23 and recorded in the CR register.
 - [ ] The organisation profile README explains the AIVSS relationship and clearly labels the integration as Proposed until the relevant work packages are implemented.
 - [ ] Foundation and landscape work packages are completed with primary-source citations, explicit scope boundaries, and no copied OWASP scoring content.
 - [ ] Architecture documentation traces vulnerability/exploit path → affected component → AIVSS assessment/evidence → Zero-TAF boundary/control → verified mitigation/residual exposure → operational disposition.
@@ -129,3 +129,11 @@ The programme site remains a rendering surface and is updated only after the aut
 - Not an assertion that Zero-TAF is endorsed by OWASP, that OWASP endorses Zero-TAF, or that any contribution has been accepted.
 - Not an AI-safety, fairness, alignment, or model-quality assessment programme.
 - Not an immediate change to normative clauses, schemas, runtime code, or conformance profiles; those changes follow the staged cascade and their required CR gates.
+
+
+## 7. State history
+
+| Date | State | Record |
+|---|---|---|
+| 2026-12-23 | Proposed | CR-ZTAF-012 opened for programme review. |
+| 2026-12-23 | Accepted | Programme owner authorised the CR to proceed; implementation remains subject to the staged work packages and acceptance criteria above. |
