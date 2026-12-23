@@ -33,7 +33,7 @@ Establish a formally governed integration in which:
 ### 3.1 Governance and programme framing — this CR
 
 - ztaf-governance/change-requests/CR-ZTAF-012.md — this programme-level change request.
-- ztaf-governance/change-requests/cr-register.md — register this CR as Proposed.
+- ztaf-governance/change-requests/cr-register.md — register this CR as Accepted.
 - .github/profile/README.md — introduce the AIVSS relationship, the Zero-TAF extension, the separation of responsibilities, and the Proposed status.
 - Preserve ADR-ZTAF-0004: cite external material, never copy it. Any outbound contribution to OWASP remains owner-gated and must cite Zero-TAF records rather than duplicate them.
 
